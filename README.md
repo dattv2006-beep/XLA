@@ -6,17 +6,19 @@
 XLA/
 ├── weights_extracted/
 │   └── ALPR_v2/
-│       ├── best.pt          # Model segmentation biển số
-│       └── ocr.pt           # Model nhận diện ký tự
-├── app_2.py                 # File chạy giao diện chính (sẽ upload sau)
+│       ├── models/               
+│       ├── alpr_engine.py        
+│       ├── app.py                
+│       ├── ket_qua_bien_so.xlsx  
+│       └── nguồn.txt             
 └── README.md
 ```
 
 ## Cài đặt & Chạy ứng dụng
 
 ```bash
-git clone https://github.com/dattv2006-beep/XLA.git
-cd XLA
+git clone [https://github.com/dattv2006-beep/XLA.git](https://github.com/dattv2006-beep/XLA.git)
+cd XLA/weights_extracted/ALPR_v2
 pip install ultralytics opencv-python pillow
-python app_2.py
+python app.py
 ```
